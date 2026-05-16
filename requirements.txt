@@ -1,0 +1,8 @@
+fastapi==0.128.00
+uvicorn
+pandas
+numpy
+scikit-learn
+joblib
+jinja2
+python-multipart
