@@ -43,7 +43,7 @@ docker build -t aryankumarsaha/insurance-app .
 Run the container:
 
 Bash
-docker run -p 8000:8000 -p 8501:8501 aryankumarsaha/insurance-app
+docker run -p 8000:8000 -p 8501:8501 yathathtiwari/insurance-app
 Access the app at http://localhost:8501.
 
 📡 API Endpoints
